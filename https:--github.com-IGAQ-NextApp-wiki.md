@@ -1,0 +1,1 @@
+[Go to Wiki](https://github.com/IGAQ/NextApp/wiki)
